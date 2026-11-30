@@ -15,7 +15,7 @@ class Date {
     int day() const;
     int month() const;
     int year() const;
-    bool isDate(int day, int month, int year);
+    bool isDate(int day, int month, int year) const;
 };
 
 #endif
