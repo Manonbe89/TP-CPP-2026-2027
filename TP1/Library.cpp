@@ -1,7 +1,7 @@
 #include "Library.h"
 
-Library::Library(Book &book, Reader &reader, Loan &loan)
-:book_(book), reader_(reader), loan_(loan)
+Library::Library(std::vector<Author> author_list, std::vector<Book> book_list, std::vector<Reader> reader_list)
+:author_list_(author_list), book_list_(book_list), reader_list_(reader_list), loan_list_({})
 {
 }
 
@@ -51,5 +51,14 @@ void Library::loanBook(Book book, Date date, Reader reader)
     if (isBookFree(book) == 1){
         Loan loan(date, book.isbn(), reader.id());
         loan_list_.push_back(loan);
+    }
+}
+
+void Library::returnBook(Book book, Reader reader)
+{
+    for(int i = 0; i < loan_list_.size(); i++){
+        if(book.isbn() == loan_list_[i].isbn() && loan_list_[i].id() == reader.id()){
+            loan_list_.erase(loan_list_.begin() + i);
+        }
     }
 }
