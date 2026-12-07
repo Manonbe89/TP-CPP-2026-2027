@@ -37,4 +37,6 @@ int main() {
     my_library.addReaderList(reader2);
     my_library.addReaderList(reader3);
     std::cout << reader1;
+    std::cout << author1;
+    std::cout << book1;
 }

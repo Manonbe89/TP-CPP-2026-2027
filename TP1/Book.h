@@ -20,8 +20,9 @@ class Book {
     Author author() const;
     std::string language() const;
     std::string type() const;
-    Date date_publication() const;
+    Date publicationDate() const;
     int isbn() const;
     std::vector<std::string> list_id() const;
+    friend std::ostream& operator<<(std::ostream& os, const Book& book);
 };
 #endif

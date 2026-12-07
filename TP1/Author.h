@@ -15,6 +15,7 @@ class Author {
     std::string lastname() const;
     std::string name() const;
     Date birthDate() const;
+    friend std::ostream& operator<<(std::ostream& os, const Author& author);
 };
 
 #endif

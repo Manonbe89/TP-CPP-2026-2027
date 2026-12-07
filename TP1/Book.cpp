@@ -25,7 +25,7 @@ std::string Book::type() const
     return type_;
 }
 
-Date Book::date_publication() const
+Date Book::publicationDate() const
 {
     return date_publication_;
 }
@@ -38,4 +38,12 @@ int Book::isbn() const
 std::vector<std::string> Book::list_id() const
 {
     return list_id_;
+}
+
+std::ostream &operator<<(std::ostream &os, const Book &book)
+{
+    os << "titre : " << book.title_ << " auteur : " << book.author_ << " langue : " << book.language_ << " type : " << book.type_
+    << " date de publication : " << book.publicationDate().day() << "/" << book.publicationDate().month() << "/" << book.publicationDate().year() 
+    << " isbn " << book.isbn_ << std::endl;
+    return os;
 }

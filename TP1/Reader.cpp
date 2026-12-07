@@ -26,6 +26,6 @@ std::vector<int> Reader::list_isbn() const
 }
 
 std::ostream& operator<<(std::ostream& os, const Reader& reader) {  
-    os << "id : " << reader.id() << " nom : " << reader.lastname() << " prenom : " << reader.name(); 
+    os << "id : " << reader.id() << " nom : " << reader.lastname() << " prenom : " << reader.name() << std::endl; 
     return os; 
 }
