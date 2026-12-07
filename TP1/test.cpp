@@ -1,6 +1,8 @@
 #include "Library.h"
 
 int main() {
+    //Initialisation de la librairie
+    Library my_library("truc");
     Date date1(10, 11, 1991);
     Date date2(27, 5, 1990);
     Date date3(19, 1, 1982);
@@ -19,8 +21,20 @@ int main() {
     Reader reader1("Frangipane/Belle", "Bettstatter", "Manon");
     Reader reader2("Sister", "Bettstatter", "Laura");
     Reader reader3("Sister", "Bettstatter", "Sarah");
-    std::vector<Author> author_list = {author1, author2, author3, author4, author5};
-    std::vector<Book> book_list = {book1, book2, book3, book4, book5};
-    std::vector<Reader> reader_list = {reader1, reader2, reader3};
-    Library my_library(author_list, book_list, reader_list);
+
+    //Fonctions
+    my_library.addAuthorList(author1);
+    my_library.addAuthorList(author2);
+    my_library.addAuthorList(author3);
+    my_library.addAuthorList(author4);
+    my_library.addAuthorList(author5);
+    my_library.addBookList(book1);
+    my_library.addBookList(book2);
+    my_library.addBookList(book3);
+    my_library.addBookList(book4);
+    my_library.addBookList(book5);
+    my_library.addReaderList(reader1);
+    my_library.addReaderList(reader2);
+    my_library.addReaderList(reader3);
+    std::cout << reader1;
 }

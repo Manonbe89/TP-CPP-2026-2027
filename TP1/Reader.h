@@ -2,6 +2,7 @@
 #define READER_H
 #include <string>
 #include <vector>
+#include <iostream>
 
 class Reader {
 
@@ -17,6 +18,7 @@ class Reader {
     std::string lastname() const;
     std::string name() const;
     std::vector<int> list_isbn() const;
+    friend std::ostream& operator<<(std::ostream& os, const Reader& reader);
 };
 
 #endif

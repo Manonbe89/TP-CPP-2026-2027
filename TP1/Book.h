@@ -15,7 +15,7 @@ class Book {
     std::vector<std::string> list_id_;
 
     public :
-    Book(const std::string &title, const Author &author, const std::string &language, const std::string &type, Date& date_publication, int isbn);
+    Book(const std::string &title, const Author &author, const std::string &language, const std::string &type, const Date& date_publication, int isbn);
     std::string title() const;
     Author author() const;
     std::string language() const;
