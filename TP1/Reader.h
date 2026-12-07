@@ -17,6 +17,9 @@ class Reader {
     std::string id() const;
     std::string lastname() const;
     std::string name() const;
+    int isbn(int i) const;
+    void addListIsbn(int isbn);
+    void eraseListIsbn(int isbn);
     std::vector<int> list_isbn() const;
     friend std::ostream& operator<<(std::ostream& os, const Reader& reader);
 };

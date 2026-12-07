@@ -23,6 +23,10 @@ class Library {
     bool isBookFree(Book& book);
     void loanBook(Book& book, Date& date, Reader& reader);
     void returnBook(Book& book, Reader& reader);
+    void searchBookAuthor(Author& author);
+    void calculate();
+    void searchBookReader(Reader& reader);
+    void setClassement();
 };
 
 #endif
