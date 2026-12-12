@@ -23,7 +23,7 @@ int Date::year() const
     return year_;
 }
 
-bool Date::isDate(int day, int month, int year)
+bool Date::isDate(int day, int month, int year) const
 {
     if ((day < 1) || (day>31)) 
         return false; 

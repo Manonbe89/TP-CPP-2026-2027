@@ -24,3 +24,9 @@ Date Author::birthDate() const
 {
     return birth_date_;
 }
+
+std::ostream& operator<<(std::ostream& os, const Author& author) {  
+    os << "id : " << author.id() << " nom : " << author.lastname() << " prenom : " << author.name() << " date de naissance : " 
+    << author.birthDate().day() << "/" << author.birthDate().month() << "/" << author.birthDate().year() << std::endl;
+    return os; 
+}
