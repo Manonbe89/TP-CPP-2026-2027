@@ -1,7 +1,7 @@
 #include "BasicEncrypt.h"
 
 BasicEncrypt::BasicEncrypt()
-: Encrypt("Salut", "Coucou")
+: Encrypt("", "")
 {
 }
 

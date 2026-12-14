@@ -1,6 +1,6 @@
 #include "Encrypt.h"
 
-Encrypt::Encrypt(std::string plain, std::string cipher)
+Encrypt::Encrypt(const std::string& plain, const std::string& cipher)
 :_plain(plain), _cipher(cipher)
 {
 }
@@ -33,7 +33,7 @@ void Encrypt::decode()
 {
 }
 
-void Encrypt::read(std::string file, std::string message)
+void Encrypt::write(const std::string& file, const std::string& message)
 {
     std::ofstream my_stream_(file);
     if(my_stream_){
@@ -43,14 +43,14 @@ void Encrypt::read(std::string file, std::string message)
         std::cout << "ERREUR : Impossible d'ouvrir le fichier." << std::endl;
 }
 
-void Encrypt::write(std::string file, std::string line)
+void Encrypt::read(const std::string& file)
 {
     std::ifstream my_stream_(file);
     if(my_stream_){
-        while(getline(my_stream_, line)){
-            getline(my_stream_, line);
+        std::string compteur;
+        while(getline(my_stream_, compteur)){
+            _plain += compteur + "\n";
         }
-
     }
     else 
         std::cout << "ERREUR : Impossible d'ouvrir le fichier." << std::endl;

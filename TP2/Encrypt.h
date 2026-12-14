@@ -10,15 +10,15 @@ class Encrypt {
     std::string _cipher;
 
     public :
-    Encrypt(std::string plain, std::string cipher);
+    Encrypt(const std::string& plain, const std::string& cipher);
     std::string plain();
     std::string cipher();
     void display_plain();
     void display_cipher();
     virtual void encode();
     virtual void decode();
-    void read(std::string file, std::string message);
-    void write(std::string file, std::string line);
+    void read(const std::string& file);
+    void write(const std::string& file, const std::string& line);
 };
 
 #endif
