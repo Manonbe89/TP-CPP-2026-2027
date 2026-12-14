@@ -15,6 +15,24 @@ std::string Encrypt::cipher()
     return _cipher;
 }
 
+void Encrypt::display_plain()
+{
+    std::cout << "plain : " << _plain << std::endl;
+}
+
+void Encrypt::display_cipher()
+{
+    std::cout << "cipher : " << _cipher << std::endl;
+}
+
+void Encrypt::encode()
+{
+}
+
+void Encrypt::decode()
+{
+}
+
 void Encrypt::read(std::string file, std::string message)
 {
     std::ofstream my_stream_(file);
